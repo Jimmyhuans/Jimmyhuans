@@ -2,6 +2,7 @@
 
 - :desktop_computer: I'm a Rust systems engineer, document-tool builder and music engineer.
 - :rainbow: My interests sit around **eBPF & networking**, **typesetting & documents**, and **Linux tooling**.
+- :musical_note: I run [SomaMusic](https://somamusic.art), an independent music studio doing recording, mixing & mastering.
 - :globe_with_meridians: Notes and writing at [huans.site](https://huans.site).
 - :blush: Glad to meet you, feel free to engage in communication.
 
@@ -43,4 +44,4 @@
 
 ### Find me
 
-[Website](https://huans.site) · [somadoc.art](https://somadoc.art) · [GitHub](https://github.com/Jimmyhuans) · [huan@hauns.site](mailto:huan@hauns.site)
+[Website](https://huans.site) · [SomaMusic](https://somamusic.art) · [somadoc.art](https://somadoc.art) · [GitHub](https://github.com/Jimmyhuans) · [huan@hauns.site](mailto:huan@hauns.site)
