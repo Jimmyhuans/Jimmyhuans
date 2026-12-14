@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <image x="0" y="0" width="1080" height="720" href="cosmos-moments-bg.jpg" preserveAspectRatio="xMidYMid slice"/>
+  <!-- soft glow behind the cat -->
+  <g filter="url(#blur)" opacity="0.35">
+    <image x="10" y="126" width="396" height="608" href="cat-pixel-lit-flip.png" style="image-rendering:pixelated"/>
+  </g>
+  <!-- pixel cat: mirrored so it faces right toward the planet; cut edge is flush left/bottom -->
+  <image x="0" y="112" width="396" height="608" href="cat-pixel-lit-flip.png" style="image-rendering:pixelated"/>
+</svg>
