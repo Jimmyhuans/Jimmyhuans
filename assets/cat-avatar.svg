@@ -52,10 +52,10 @@
     </g>
     <!-- soft glow behind cat -->
     <g filter="url(#blur)" opacity="0.4">
-      <image x="212" y="204" width="396" height="608" href="cat-pixel-lit.png" style="image-rendering:pixelated"/>
+      <image x="414" y="204" width="396" height="608" href="cat-pixel-lit.png" style="image-rendering:pixelated"/>
     </g>
     <!-- pixel cat -->
-    <image x="202" y="192" width="396" height="608" href="cat-pixel-lit.png" style="image-rendering:pixelated"/>
+    <image x="404" y="192" width="396" height="608" href="cat-pixel-lit.png" style="image-rendering:pixelated"/>
     <rect width="800" height="800" fill="url(#vig)"/>
   </g>
 </svg>
