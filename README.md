@@ -6,11 +6,6 @@
 - :globe_with_meridians: Notes and writing at [huans.site](https://huans.site).
 - :blush: Glad to meet you, feel free to engage in communication.
 
-### Profile Stats
-
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=Jimmyhuans&show_icons=true&theme=catppuccin_latte&hide_border=true&bg_color=ffffff" alt="Jimmyhuans's Profile Stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jimmyhuans&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&bg_color=ffffff" alt="Jimmyhuans's Top Langs" /> |
-| ------------- | ------------- |
-
 [![Jimmyhuans's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Jimmyhuans&theme=tokyo-night&bg_color=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ### Skills & Tech
