@@ -1,3 +1,5 @@
+<img src="assets/hd2d-card.png" width="100%" alt="Huanhuan (Jimmy) Zhang — HD-2D style pixel cat card">
+
 ### Hi! :wave:I'm Huanhuan (Jimmy) Zhang
 
 - :desktop_computer: I'm a Rust systems engineer, document-tool builder and music engineer.
